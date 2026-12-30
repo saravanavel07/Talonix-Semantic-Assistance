@@ -1,9 +1,15 @@
 <div align="center">
 
-<!-- Animated particle-style header -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:10172A,50:6D28D9,100:06B6D4&text=TALONIX&fontColor=FFFFFF&fontSize=64&fontAlignY=42&animation=fadeIn&stroke=06B6D4&strokeWidth=1" alt="Animated Talonix particle banner" width="100%" />
+<!-- Full-width animated hero banner -->
+<img src="https://capsule-render.vercel.app/api?type=venom&height=320&color=0:10172A,50:6D28D9,100:06B6D4&text=TALONIX&fontColor=FFFFFF&fontSize=76&fontAlignY=43&animation=fadeIn&stroke=06B6D4&strokeWidth=1" alt="Wide animated Talonix hero banner" width="100%" />
 
-<!-- Animated typography; Orbitron is provided by the typing SVG service. -->
+<br />
+
+<!-- Original scalable Talonix logo, created for this repository -->
+<img src="./assets/talonix-logo.svg" alt="Original Talonix 3D-inspired logo" width="320" />
+
+<br />
+
 <a href="https://github.com/saravanavel07/Talonix-Semantic-Assistance">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=820&lines=SEMANTIC+ASSISTANCE;SEARCH+BEYOND+KEYWORDS;TURN+INFORMATION+INTO+INSIGHT" alt="Animated Talonix tagline" />
 </a>
@@ -11,7 +17,7 @@
 ### ✨ AI-powered semantic discovery ✨
 
 [![GitHub repository](https://img.shields.io/badge/GitHub-Talonix--Semantic--Assistance-181717?style=for-the-badge&logo=github)](https://github.com/saravanavel07/Talonix-Semantic-Assistance)
-[![Made for semantic search](https://img.shields.io/badge/Focus-Semantic%20Search-06B6D4?style=for-the-badge)](#-what-it-is)
+[![Focus: semantic search](https://img.shields.io/badge/Focus-Semantic%20Search-06B6D4?style=for-the-badge)](#-what-it-is)
 
 </div>
 
@@ -38,11 +44,11 @@
 - Exploring codebases or large collections of content
 - Semantic exploration for academic and enterprise workflows
 
-## 🪄 The animated README
+## 🪄 Animated and 3D-inspired design
 
-This README uses animated image services for the particle-style banner and typing headline. The **Orbitron** typeface is applied to the animated headline by the image service. GitHub sanitizes README HTML and does not allow arbitrary JavaScript or custom CSS, so page-wide live particle simulations and custom font imports cannot run directly inside a README. The animations here are image-based and do not affect the application itself.
+The wide animated hero and typing headline add motion to the README, while the repository's original Talonix logo uses layered, beveled shapes for a 3D-inspired look. [Open or download the logo SVG](./assets/talonix-logo.svg) to reuse it at any size.
 
-If an animation service is unavailable, the project name and description above remain readable as normal Markdown.
+GitHub README files cannot run arbitrary JavaScript or WebGL, so these visuals are rendered as images rather than interactive 3D scenes. The animated banner and headline depend on external image services; the title, logo, and project description remain readable if those services are unavailable.
 
 ## 🚀 Getting started
 
